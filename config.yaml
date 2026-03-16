@@ -1,0 +1,72 @@
+# home_airport: "MCO"
+home_airports:
+  - MCO
+  - TPA
+
+
+destinations:
+  - city: "London"
+    airport: "LHR"
+    target_price: 450
+
+  - city: "Tokyo"
+    airport: "HND"
+    target_price: 700
+
+  - city: "San Francisco"
+    airport: "SFO"
+    target_price: 200
+
+  - city: "Paris"
+    airport: "CDG"
+    target_price: 500
+
+  - city: "Dubai"
+    airport: "DXB"
+    target_price: 650
+
+  - city: "Singapore"
+    airport: "SIN"
+    target_price: 700
+
+  - city: "Sydney"
+    airport: "SYD"
+    target_price: 900
+
+  - city: "Toronto"
+    airport: "YYZ"
+    target_price: 250
+
+  - city: "Mexico City"
+    airport: "MEX"
+    target_price: 250
+
+  - city: "Amsterdam"
+    airport: "AMS"
+    target_price: 500
+
+  - city: "Frankfurt"
+    airport: "FRA"
+    target_price: 500
+
+  - city: "Seoul"
+    airport: "ICN"
+    target_price: 700
+
+  - city: "Bangkok"
+    airport: "BKK"
+    target_price: 600
+
+  - city: "Johannesburg"
+    airport: "JNB"
+    target_price: 700
+
+  - city: "Buenos Aires"
+    airport: "EZE"
+    target_price: 600
+
+
+wildcard_rules:
+  enabled: true
+  max_price: 500
+  max_results: 10
