@@ -169,6 +169,4 @@ A polished CLI feels intentional and professional.
 
 ---
 
-## 📄 **License**
-MIT License (or whichever you choose)
 
